@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "project": "NSING_Test",
+  "chip": 1,
+  "releases": [
+    {
+      "sw": "0.2",
+      "hw": "1.0",
+      "line": "",
+      "file": "NSING_Test_HW1_0_SW0_2/NSING_Test_HW1_0_SW0_2.bfw",
+      "size": 390748,
+      "sha256": "cdfbae3335c458eb5632840754dc37ea5c612e9c085c3800b81231183949a4a2",
+      "date": "2026-12-11T06:34:26Z",
+      "signer": "MustafaGarip",
+      "notes": "Yeni deneme yapıldı versiyon 0.2 oldu",
+      "withdrawn": false,
+      "factory": "NSING_Test_HW1_0_SW0_2_merged/NSING_Test_HW1_0_SW0_2.merged.hex"
+    }
+  ]
+}
